@@ -1,2 +1,2 @@
-* SEK - Symmetric Encryption Key
-* eSEK - The encrypted version of an SEK. Must be decrypted before it can be used to perform encrypt/decryption of other text.
+* SEK - Symmetric Encryption Key (such as produced/used by AES, Twofish, and ChaCha20 encryption algorithms).
+* eSEK - The encrypted version of an SEK. Must itself be decrypted before it can be used to perform encrypt/decryption of other text.
