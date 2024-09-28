@@ -11,6 +11,7 @@ When using YubiKey in FIDO2/WebAuthn mode, the user plugs the YubiKey into their
 
 QUESTIONS:
 (1) Suppose a user has used a FIDO2 hardware security key to encrypt their secrets with TripleCrypt on host device "A". How would they use that key to decrypt their secrets on TripleCrypt host device "B", such as when needing to access a backup file because "A" is lost/broken?
+[A: The document is encrypted with a "Symmetric Encryption Key" (SEK). The SEK is then itself encrypted on/by the FIDO2 device. The encrypted SEK (eSEK) is then stored along side the encrypted document in a file containing both. This file is what is accessed on device "B" in conjunction with the FIDO2 device to decrypt the document. The eSEK could be made more secure by scrambling or adding chaff to it.
 (2) Which brand of FIDO2 keys are highest security? 
 [A: Yubico, Google Titan, Feitian MultiPass K13, and SoloKeys, are top brands.]
 (3) Is it safe to buy FIDO2 keys on Amazon, or best to go directly to the manufacturer? 
