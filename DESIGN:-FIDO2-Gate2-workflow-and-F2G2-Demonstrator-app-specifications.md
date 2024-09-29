@@ -1,3 +1,5 @@
+(See G2F2 Demonstrator specifications document attached at bottom of this page.)
+
 -------------- From dialog with "o1 Guide: PWAs & 2FA 001" --------------------
 
 I SAID:
