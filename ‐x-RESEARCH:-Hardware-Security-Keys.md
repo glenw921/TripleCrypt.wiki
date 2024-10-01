@@ -1,3 +1,5 @@
+DEPRECATED: There is no way to create an inviolable gate with FIDO2 authentication without a server to ensure the step isn't skipped. Also, there is no API for browser-based JavaScript access to PIV, nor OpenPGP, (could do it with WASM, but that would violate TripleCrypt's code transparency ethic).
+
 YubiKeys and other hardware security keys are physical devices that generate One-Time Passwords (OTP) or use FIDO2/WebAuthn for authentication. YubiKeys can work offline for OTP generation or through WebAuthn for local authentication.
 
 Compatibility:
