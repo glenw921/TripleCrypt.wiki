@@ -1,3 +1,5 @@
+DEPRECATED: There is no way to create an inviolable gate with local biometrics validation because no reliable key value is returned from the authentication process. The biometric hash is generated, stored, and utilized, for authentication all internally to the OS - no browser API access.
+ 
 Local Biometrics (e.g., Windows Hello, Face ID, Touch ID)
 Windows Hello (for Windows), Face ID (iOS), and Touch ID (iOS, macOS) are biometric authentication methods available on modern devices that can be used locally and offline. They authenticate the user against locally stored biometric data without requiring an internet connection.
 
