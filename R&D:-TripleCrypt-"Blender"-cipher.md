@@ -4,7 +4,7 @@ Create a JavaScript function library, to be named TCBlender.js, with these utili
    - OUTPUT: Ciphered Text and Cipher Key (a code that captures the sequence of cipher actions taken such that the actions can be reversed in order). 
    - This function applies multiple sequences of scrambling, substitution, and compression, to remove the ability to combat deciphering techniques, such as frequency analysis.
    - Substitution:
-      . Create a substitution dictionary and RANDOMLY (a character can be assigned itself) assign a substitution character for each plain text character.
+      * Create a substitution dictionary and RANDOMLY (a character can be assigned itself) assign a substitution character for each plain text character.
       . Common English letter combinations should be replaced with a single character. ("th", "ea", "ie", etc.)
       . Hi frequency characters should have multiple substitutions to reduce their frequency.
       . Low frequency characters will be hidden by a matching number of randomly placed chaff characters which have no meaning.
