@@ -101,16 +101,18 @@ Tell me more about CRYSTALS-Kyber for use in JavaScript web apps.
 
 COPILOT SAID:
 
-CRYSTALS-Kyber
+- CRYSTALS-Kyber -
 
 Strengths:
 
 [Security: CRYSTALS-Kyber is based on structured lattices, which are believed to be resistant to quantum attacks](https://www.nist.gov/news-events/news/2022/07/nist-announces-first-four-quantum-resistant-cryptographic-algorithms)[1](https://www.nist.gov/news-events/news/2022/07/nist-announces-first-four-quantum-resistant-cryptographic-algorithms).
 [Performance: It offers good all-around performance and efficiency, making it suitable for a wide range of applications](https://csrc.nist.gov/csrc/media/Presentations/2023/nist-post-quantum-cryptography-update/2a-Moody_NIST_PQC_2.pdf)[2](https://csrc.nist.gov/csrc/media/Presentations/2023/nist-post-quantum-cryptography-update/2a-Moody_NIST_PQC_2.pdf).
 [Key Sizes: Kyber has relatively small key sizes, which makes it efficient in terms of storage and transmission](https://link.springer.com/chapter/10.1007/978-3-031-30872-7_18)[3](https://link.springer.com/chapter/10.1007/978-3-031-30872-7_18).
+
 Weaknesses:
 
 [Complexity: While Kyber is efficient, its implementation can be complex, requiring careful handling to avoid potential vulnerabilities](https://www.nist.gov/news-events/news/2022/07/nist-announces-first-four-quantum-resistant-cryptographic-algorithms)[2](https://csrc.nist.gov/csrc/media/Presentations/2023/nist-post-quantum-cryptography-update/2a-Moody_NIST_PQC_2.pdf).
+
 Availability for JavaScript:
 
 FOSS Libraries: There are several FOSS implementations of CRYSTALS-Kyber available for JavaScript, including:
