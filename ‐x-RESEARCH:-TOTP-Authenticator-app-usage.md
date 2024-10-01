@@ -1,3 +1,5 @@
+DEPRECATED: There is no way to create an inviolable gate with TOTP/HMAC validation without a server to ensure the step isn't skipped.
+
 Google Authenticator, Microsoft Authenticator, and similar apps use Time-based One-Time Passwords (TOTP), which generate a unique password that changes every 30 seconds. These codes are based on a shared secret between the app and the PWA and do not require an internet connection once the secret has been exchanged.
 
 Compatibility:
