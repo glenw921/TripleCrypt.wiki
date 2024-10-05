@@ -22,6 +22,3 @@ A: When it comes to managing your truly critical secrets, you should always assu
 Q: Is TripleCrypt's encryption safe against  quantum code cracking and the relentless advance of computing power? If a cyber criminal gets my TC archive and holds onto it for 20 years, will my secrets still be safe?
 A: The brute force code cracking power of computers advances geometrically with time. Quantum cracking is only a theoretical threat at the time of this writing, but TripleCrypt (TC) and good archive management will provide you with some security if it ever arrives. Here's how TC will keep your secrets safer for longer: (1) Using multiple encryption algorithms means no single quantum crack or algorithm weaknesses will make your secrets vulnerable. (2) Using TC's own dictionary cipher system ensures that just opening your TC archive will reveal nothing. The cipher dictionary file is required to make the unencrypted archive data meaningful. By storing your unique cipher dictionary separate from your archive, you can ensure no single data breach will make your secrets vulnerable. (3) If you access and store your TripleCrypt files strictly on offline devices, you ensure that no data breach nor spyware will ever reveal your secrets. TripleCrypt makes this offline management possible.
 
-
-
- 
