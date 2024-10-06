@@ -1,3 +1,6 @@
+NOTE!!: If a TripleCrypt (TC) host device is to be shared by more than one user (such as in the case of a family that only has one offline device), then it is essential that controls are put in place to reduce the ease of one user spying on the TC Vault content of another - which could be done by modifying TC's code so that it captures user credentials or secrets. 
+
+
 FROM o1 chat:
 
 -- Tamper Detection or Code Integrity Checks --
